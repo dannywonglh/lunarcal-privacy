@@ -41,3 +41,7 @@ If this policy changes, the new version will appear on this page with a new effe
 ## Contacting support
 
 If you tap Email Support in Settings, LunarCal prepares an email with a report attached. The report has your app version, device model, iOS version, region, languages, time zone, App Store country, permissions, LunarCal settings, how many calendars and lists you have and what kinds, iCloud sync status and the widgets you use. It doesn't include your events, reminders, calendar names or location. Nothing is sent unless you send it, and it's used only to answer your question.
+
+## Contact
+
+Questions about this policy: apps.bydannywong@gmail.com
